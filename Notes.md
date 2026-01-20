@@ -33,3 +33,21 @@ name.strip => Remove all the spaces in the string
 ri command to get the docs
 * ri ljust
 * ri String
+
+puts method is part of the default object => self
+puts => self.puts
+
+no need to specifically put the return at the end of a method.
+
+Method definition with the name parameters:
+def movie_info(title:, rank: 5)
+  starts = "X"
+  puts "#{title} has a rank of #{rank}: #{starts * rank}"
+end
+
+Create a new instance => String.new("Ghostbusters")
+
+Show the content of an instance:
+puts movie_1.inspect => #<Movie:0x00007eff296e8410 @title="Goonies", @rank=10>
+
+In classes, use the instance variable => @name = name
